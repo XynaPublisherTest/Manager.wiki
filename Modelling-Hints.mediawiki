@@ -3,5 +3,3 @@ Here can you find some hints about modeling.
 =Images=
 
 {{/images/stars.jpg|Stars}}
-
-{{https://github.com/XynaPublisherTest/repository/Anyx-Documentation/master/images/stars.jpg|Another Stars}}
