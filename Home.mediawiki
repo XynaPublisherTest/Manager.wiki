@@ -1,0 +1,7 @@
+Welcome to the Manager wiki!
+
+=Section 1=
+Content of section 1
+
+==Sub Section==
+Content of sub section
